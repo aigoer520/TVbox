@@ -2,46 +2,46 @@
 
 - 官网：https://www.tvbox.org/
 - 仓库：https://github.com/TVboxorg/TVbox
-- 生成时间（UTC）：`2026-12-02T14:49:19Z`
-- 可用：**21** / 38
+- 生成时间（UTC）：`2026-12-03T19:15:49Z`
+- 可用：**22** / 38
 
 | 状态 | 分组 | 名称 | 耗时 | 说明 |
 | --- | --- | --- | --- | --- |
-| UP | pref | 王二小 | 469ms | 混合线路，以网盘(4K)为主，适合网盘VIP用户 |
-| DOWN | pref | 菜妮丝 | 123ms | 常规线路，推荐瓜子、金牌等线路 |
+| UP | pref | 王二小 | 1230ms | 混合线路，以网盘(4K)为主，适合网盘VIP用户 |
+| DOWN | pref | 菜妮丝 | 443ms | 常规线路，推荐瓜子、金牌等线路 |
 | DOWN | pref | 饭太硬 | 0ms | 混合线路，推荐荐片等线路 |
 | DOWN | pref | 肥猫 | 0ms | 混合线路，推荐肥猫、瓜子、金牌等线路 |
-| DOWN | pref | 少儿频道 | 572ms | 常规线路，启蒙、少儿、小/初/高 |
-| UP | pref | 俊哥 | 906ms | 常规线路 |
-| UP | pref | 小盒子 | 269ms | 常规线路 |
-| DOWN | pref | 4k云盘接口 | 350ms | 混合线路，可用性较差 |
-| DOWN | pref | 无意云 | 270ms | 混合线路，若不用网盘的话可以选排序靠后的线路，画质较高 |
-| DOWN | pref | 欧歌接口 | 452ms | 常规影视线路 |
-| UP | back | 小盒子4K | 29ms | 4K高清线路 |
-| UP | back | 二月红接口 | 4095ms | 综合影视源 |
+| DOWN | pref | 少儿频道 | 888ms | 常规线路，启蒙、少儿、小/初/高 |
+| UP | pref | 俊哥 | 898ms | 常规线路 |
+| UP | pref | 小盒子 | 434ms | 常规线路 |
+| DOWN | pref | 4k云盘接口 | 217ms | 混合线路，可用性较差 |
+| DOWN | pref | 无意云 | 1008ms | 混合线路，若不用网盘的话可以选排序靠后的线路，画质较高 |
+| DOWN | pref | 欧歌接口 | 540ms | 常规影视线路 |
+| UP | back | 小盒子4K | 248ms | 4K高清线路 |
+| UP | back | 二月红接口 | 1757ms | 综合影视源 |
 | DOWN | back | 欧歌免费 | 0ms | 欧歌免费公用线路 |
-| DOWN | back | 王二小接口 | 1003ms | 王二小备用线路 |
-| DOWN | back | 王二小放牛娃 | 663ms | 王二小网盘备用源 |
-| UP | back | 饭太硬 | 187ms | 混合线路，推荐荐片等线路 |
-| UP | back | 潇洒 | 96ms | 综合高清线路 |
-| UP | back | 牛二 | 284ms | 网盘4K混合线路 |
-| DOWN | back | uuccc | 1456ms | 通用影视线路 |
-| DOWN | back | fmys | 2387ms | 综合聚合线路 |
-| DOWN | back | 饭太硬备用 | 534ms | 饭太硬备用访问地址 |
-| DOWN | back | 新接口 | 2946ms | 全新综合聚合源 |
-| UP | back | ok线路1 | 277ms | 稳定通用影视源 |
-| UP | back | 荐片 | 211ms | 荐片高清专用线路 |
-| UP | back | my interface | 407ms | 自建本地接口源 |
-| UP | back | 1号VIP源 | 2901ms | VIP付费影视线路 |
-| UP | back | 软件内置源 | 604ms | 本地端口服务接口 |
-| UP | back | ok线路2 | 22ms | Gist托管备用源 |
-| UP | back | 11号托管源 | 219ms | Github静态加速源 |
-| UP | back | 摸鱼儿 | 496ms | 鱼影视专用线路 |
-| DOWN | back | sss公用源 | 648ms | 长期稳定通用线路 |
-| UP | back | 牛儿 | 241ms | 牛二同站备用wex源 |
-| UP | back | 拾光 | 106ms | SVIP高清影视托管源 |
-| UP | back | 神秘大佬 | 201ms | Github加速聚合综合源 |
-| UP | back | 潇洒Github备用 | 163ms | 潇洒线路镜像加速地址 |
-| DOWN | back | 小苹果线路 | 221ms | Bitbucket托管苹果影视源 |
-| DOWN | back | 66号GitCode源 | 1067ms | 国内Gitee类静态影视接口 |
-| UP | back | 金鹰 | 1668ms | 金鹰影视专用聚合线路 |
+| DOWN | back | 王二小接口 | 767ms | 王二小备用线路 |
+| DOWN | back | 王二小放牛娃 | 1159ms | 王二小网盘备用源 |
+| UP | back | 饭太硬 | 601ms | 混合线路，推荐荐片等线路 |
+| UP | back | 潇洒 | 176ms | 综合高清线路 |
+| UP | back | 牛二 | 1269ms | 网盘4K混合线路 |
+| DOWN | back | uuccc | 1720ms | 通用影视线路 |
+| DOWN | back | fmys | 1964ms | 综合聚合线路 |
+| UP | back | 饭太硬备用 | 1516ms | 饭太硬备用访问地址 |
+| DOWN | back | 新接口 | 2014ms | 全新综合聚合源 |
+| UP | back | ok线路1 | 384ms | 稳定通用影视源 |
+| UP | back | 荐片 | 641ms | 荐片高清专用线路 |
+| UP | back | my interface | 339ms | 自建本地接口源 |
+| UP | back | 1号VIP源 | 1493ms | VIP付费影视线路 |
+| UP | back | 软件内置源 | 588ms | 本地端口服务接口 |
+| UP | back | ok线路2 | 161ms | Gist托管备用源 |
+| UP | back | 11号托管源 | 57ms | Github静态加速源 |
+| UP | back | 摸鱼儿 | 534ms | 鱼影视专用线路 |
+| DOWN | back | sss公用源 | 700ms | 长期稳定通用线路 |
+| UP | back | 牛儿 | 1331ms | 牛二同站备用wex源 |
+| UP | back | 拾光 | 341ms | SVIP高清影视托管源 |
+| UP | back | 神秘大佬 | 424ms | Github加速聚合综合源 |
+| UP | back | 潇洒Github备用 | 3808ms | 潇洒线路镜像加速地址 |
+| DOWN | back | 小苹果线路 | 126ms | Bitbucket托管苹果影视源 |
+| DOWN | back | 66号GitCode源 | 977ms | 国内Gitee类静态影视接口 |
+| UP | back | 金鹰 | 1918ms | 金鹰影视专用聚合线路 |
