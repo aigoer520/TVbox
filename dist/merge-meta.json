@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T21:43:41Z",
+  "generated_at": "2026-12-18T03:41:48Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
   "sites": 160,
   "parses": 49,
-  "lives": 23,
+  "lives": 24,
   "sources": [
     {
       "id": "pref-001",
@@ -73,7 +73,7 @@
       "group": "back",
       "url": "https://qist.wyfc.qzz.io/fty.json",
       "primary": false,
-      "sites_added": 47,
+      "sites_added": 46,
       "sites_skipped": 3,
       "spider": "https://qist.wyfc.qzz.io/jar/fan.txt"
     },
