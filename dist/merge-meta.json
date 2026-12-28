@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T21:48:57Z",
+  "generated_at": "2026-12-28T04:24:16Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "小盒子",
   "sites": 160,
-  "parses": 46,
-  "lives": 24,
+  "parses": 35,
+  "lives": 23,
   "sources": [
     {
       "id": "pref-007",
@@ -26,16 +26,6 @@
       "sites_added": 99,
       "sites_skipped": 0,
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
-    },
-    {
-      "id": "pref-006",
-      "name": "俊哥",
-      "group": "pref",
-      "url": "http://home.jundie.top:81/top98.json",
-      "primary": false,
-      "sites_added": 22,
-      "sites_skipped": 2,
-      "spider": "http://home.jundie.top:81/jar/top98_1.jar"
     },
     {
       "id": "back-023",
